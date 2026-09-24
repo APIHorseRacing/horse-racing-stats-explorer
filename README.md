@@ -14,6 +14,8 @@ git clone https://github.com/APIHorseRacing/horse-racing-stats-explorer && cd ho
 
 You need Python 3.8 or newer, and nothing else to install. The first run asks for your key once, checks it and saves it. It then shows the dashboard: what each price band returned in Britain over the last twelve months, and the busiest trainers ranked by A/E.
 
+<img width="912" height="682" alt="image" src="https://github.com/user-attachments/assets/8893d2b7-c16f-4013-9fe9-a63add434924" />
+
 ## What it shows
 
 | Command | What you get |
@@ -43,6 +45,8 @@ Every stats command takes `--from`, `--to`, `--last 12m`, `--min-runs`, `--sort 
 
 Add `--csv` to write every row, not just the ones printed, to `data/exports/`, or name a file with `--csv out.csv`. The columns are the API's standard block, with the 95% range split into `a_e_low` and `a_e_high`.
 
+<img width="826" height="554" alt="image" src="https://github.com/user-attachments/assets/d5a77c41-46e4-457f-bf5c-2118a203585e" />
+
 ## Reading the numbers
 
 - **A/E** is actual wins divided by the wins the starting prices implied. The implied chances are normalised so each field sums to one. Above 1.00 means winning more often than the market expected.
@@ -70,6 +74,7 @@ This is real output from the API on 2026-09-24: `market --last 12m` for Britain.
 ╰──────────────────┴────────┴───────┴───────┴──────────┴──────┴───────────┴───────────┴────────┴───────────────╯
   4 of 5 testable rows are significant at 95%; about 0.2 would be by chance alone.
 ```
+<img width="921" height="864" alt="image" src="https://github.com/user-attachments/assets/f4ac3da8-ec01-4f77-8b54-0e16301dd3a0" />
 
 That table is the favourite-longshot bias: the longer the price, the worse the return. Every other figure in the tool should be read against it.
 
