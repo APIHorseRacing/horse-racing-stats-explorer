@@ -121,7 +121,7 @@ class Client:
             status = exc.code
             headers = {k.lower(): v for k, v in (exc.headers or {}).items()}
             raw = exc.read()
-        except urllib.error.URLError as exc:
+        except OSError as exc:  # no connection, or one that went quiet part way
             self._last = time.monotonic()
             raise ApiError("network", "Could not reach the API: %s" % getattr(exc, "reason", exc))
 

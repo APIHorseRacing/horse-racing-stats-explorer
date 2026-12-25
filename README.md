@@ -125,6 +125,7 @@ Seven trainers beat or trailed their prices significantly from 2017 to 2023. Non
 - [Statistics documentation](https://apihorseracing.com/documentation#statistics)
 - [Pricing](https://apihorseracing.com/pricing): statistics are on Complete + Analyst
 - [PHP client](https://github.com/APIHorseRacing/horse-racing-api-php) and [SDK](https://github.com/APIHorseRacing/horse-racing-api-sdk) for races, racecards and results
+- [Support](https://apihorseracing.com/support)
 
 ## Licence
 
