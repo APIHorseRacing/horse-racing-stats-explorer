@@ -10,6 +10,7 @@ Reads only through the documented public API. Behaviour follows the manual:
 - Branches on error.code, never on the message.
 """
 
+import http.client
 import json
 import time
 import urllib.error
@@ -121,7 +122,7 @@ class Client:
             status = exc.code
             headers = {k.lower(): v for k, v in (exc.headers or {}).items()}
             raw = exc.read()
-        except OSError as exc:  # no connection, or one that went quiet part way
+        except (OSError, http.client.HTTPException) as exc:  # no connection, or one that stopped part way
             self._last = time.monotonic()
             raise ApiError("network", "Could not reach the API: %s" % getattr(exc, "reason", exc))
 
